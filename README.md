@@ -1,10 +1,17 @@
 ### Austin Flowers
 
-Senior data engineer in Northwest Arkansas. I build production data pipelines, connect systems through REST APIs, and turn clean data into Tableau reporting, working across SQL, Python, Alteryx and cloud databases.
+Senior data engineer in Northwest Arkansas. By day I run production pipelines and move legacy stored procedures and reports onto newer platforms. The projects below are public, tested, and say what they can't do.
 
-- **Portfolio:** [austin-flowers.github.io](https://austin-flowers.github.io)
-- **Open source:** added Razer Huntsman V3 HE keyboard support to [OpenRazer](https://github.com/openrazer/openrazer/commit/cd5c4243bfafb08df7e2d2963367c3c150626eac), merged November 2026
-- **Building now:** SpeedySheets (Excel report automation) and CatchAll (self-hosted AI life planner). Data engineering projects on Databricks and Snowflake are next.
-- **Stack:** SQL (T-SQL, PL/SQL), Python, Alteryx, Azure SQL, Oracle, DB2 for i, REST APIs, Tableau
+| | |
+|---|---|
+| [**oracle-migration-lab**](https://github.com/Austin-Flowers/oracle-migration-lab) | A PL/SQL package rewritten as a PySpark job, and a reconciliation tool that proves the two agree on 32 million fields. |
+| [**fcc-complaints-elt**](https://github.com/Austin-Flowers/fcc-complaints-elt) | dbt, Airflow, DuckDB and Snowflake SQL. A daily pipeline over 3.8 million consumer complaints, with 40 data tests. |
+| [**sql-port-agent**](https://github.com/Austin-Flowers/sql-port-agent) | An agent that ports Oracle SQL to Spark and proves each answer by comparing rows. [Watch its runs](https://austin-flowers.github.io/sql-port-agent/). |
+| [**oracle2spark**](https://github.com/Austin-Flowers/oracle2spark) | A 1.5B model fine-tuned to translate SQL: from 26 to 77 of 105 right, against 50 for the usual library. |
 
-Contact: [AustinFlowers@gmail.com](mailto:AustinFlowers@gmail.com) · [LinkedIn](https://www.linkedin.com/in/apflowers/)
+**At work:** SQL (T-SQL, PL/SQL), Python, Alteryx, Azure SQL, Oracle, DB2 for i, REST APIs, Tableau
+**In these projects:** PySpark, dbt, Airflow, DuckDB, LoRA fine-tuning, MCP, LLM evals
+
+Also: Razer Huntsman V3 HE keyboard support in [OpenRazer](https://github.com/openrazer/openrazer/commit/cd5c4243bfafb08df7e2d2963367c3c150626eac), and [All-In Arcade](https://allinarcade.com), 78 browser games I built and run.
+
+[Portfolio](https://austin-flowers.github.io) · [Resume](https://austin-flowers.github.io/resume.html) · [LinkedIn](https://www.linkedin.com/in/apflowers/) · [AustinFlowers@gmail.com](mailto:AustinFlowers@gmail.com)
